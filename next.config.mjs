@@ -20,7 +20,7 @@ const nextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'sheffieldmasjids.com',
+        hostname: 'masjidly.com',
         port: '',
         pathname: '/**',
       },

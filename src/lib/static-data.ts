@@ -247,11 +247,11 @@ export const staticData = {
       },
       {
         id: 6,
-        title: "Sheffield Masjids",
-        description: "Prayer times and information for masjids across Sheffield, including Muslim Welfare House and other local mosques.",
-        imagePath: "https://sheffieldmasjids.com/favicon.ico",
+        title: "Masjidly",
+        description: "Prayer times with adhan and iqamah times from your local masjid, including Muslim Welfare House and other Sheffield mosques. Free for iPhone and Android.",
+        imagePath: "https://masjidly.com/masjidly/app-icon.png",
         category: "NAVIGATION",
-        link: "https://sheffieldmasjids.com",
+        link: "https://masjidly.com",
         isExternal: true,
         linkText: "VIEW PRAYER TIMES"
       }
